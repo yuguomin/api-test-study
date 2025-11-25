@@ -1,0 +1,23 @@
+{
+  "users": [
+    {
+      "email": "xiaoshuai@g.com",
+      "password": "$2a$10$eGAyi98EEuBtTL5KXHCt.e0uZlcWufBFL2gFa4EVxQc9kl4eudOse",
+      "id": 1
+    }
+  ],
+  "todos": [
+    {
+      "title": "test1",
+      "completed": false,
+      "userId": 1,
+      "id": 1
+    },
+    {
+      "id": 2,
+      "title": "test2",
+      "completed": true,
+      "userId": 1
+    }
+  ]
+}
